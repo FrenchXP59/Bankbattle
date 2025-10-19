@@ -1,0 +1,81 @@
+ {
+  "profiles": [
+    {
+      "id": 1,
+      "nom": "Amina El Mansouri",
+      "age": 22,
+      "profession": "Etudiante en master finance",
+      "revenus": "800 euros par mois",
+      "objectifs": "Epargne de precaution, prendre date fiscalement"
+    },
+    {
+      "id": 2,
+      "nom": "Yuki Tanaka",
+      "age": 29,
+      "profession": "Ingenieur commercial",
+      "revenus": "3800 euros par mois",
+      "objectifs": "Achat residence principale dans 2 ans"
+    },
+    {
+      "id": 3,
+      "nom": "Sofia Ahmed",
+      "age": 35,
+      "profession": "Cadre marketing",
+      "revenus": "5500 euros par mois",
+      "objectifs": "Investir en bourse, diversifier patrimoine"
+    },
+    {
+      "id": 4,
+      "nom": "Maria Santos",
+      "age": 68,
+      "profession": "Retraitee",
+      "revenus": "2200 euros par mois",
+      "objectifs": "Optimiser epargne sans risque, transmettre aux enfants"
+    },
+    {
+      "id": 5,
+      "nom": "Elias Kowalski",
+      "age": 42,
+      "profession": "Proprietaire non occupe",
+      "revenus": "4200 euros par mois",
+      "objectifs": "Proteger bien locatif contre sinistres"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "nom": "Livret A",
+      "description": "Epargne securisee garantie par l'Etat",
+      "taux": "1.7% net",
+      "avantages": "Disponibilite immediate, fiscalite nulle, securite totale"
+    },
+    {
+      "id": 2,
+      "nom": "PEL (Plan Epargne Logement)",
+      "description": "Epargne bloquee pour projet immobilier",
+      "taux": "1.75% brut",
+      "avantages": "Acces pret immobilier preferentiel, taux garanti"
+    },
+    {
+      "id": 3,
+      "nom": "PEA (Plan Epargne en Actions)",
+      "description": "Investissement actions europeennes",
+      "taux": "Variable selon performances",
+      "avantages": "Fiscalite avantageuse apres 5 ans, potentiel de gains eleve"
+    },
+    {
+      "id": 4,
+      "nom": "Assurance-Vie",
+      "description": "Epargne long terme et transmission",
+      "taux": "Variable fonds euros/UC",
+      "avantages": "Fiscalite attractive apres 8 ans, transmission optimisee"
+    },
+    {
+      "id": 5,
+      "nom": "Assurance Habitation",
+      "description": "Protection logement et biens",
+      "taux": "A partir de 10 euros par mois",
+      "avantages": "Couverture complete sinistres, obligation locataire/coproprietaire"
+    }
+  ]
+}

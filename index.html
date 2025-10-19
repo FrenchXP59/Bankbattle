@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bank Battle – Duel entre conseillers bancaires</title>
+    <meta
+      name="description"
+      content="Application interactive pour animer des battles entre équipes de conseillers bancaires : timer, scoreboard, profils clients et argumentaires en temps réel."
+    />
+    <meta name="author" content="Horizon Duo / Bank Conseil" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Bank Battle – Duel entre conseillers bancaires" />
+    <meta
+      property="og:description"
+      content="Challengez vos équipes de conseillers avec cette mini-app ludique et pédagogique : timer, scoring et argumentaires clients."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/faviconbattle.png" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/faviconbattle.png" />
+
+    <!-- Couleur du thème mobile -->
+    <meta name="theme-color" content="#2C5AA0" />
+
+    <!-- PWA -->
+    <link rel="manifest" href="/manifest.json" />
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+
+    <!-- Service Worker -->
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker
+            .register("/service-worker.js")
+            .then(() => console.log("✅ Service Worker enregistré"))
+            .catch((err) => console.error("❌ Erreur SW :", err));
+        });
+      }
+    </script>
+  </body>
+</html>

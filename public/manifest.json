@@ -1,0 +1,17 @@
+{
+  "name": "Bank Battle",
+  "short_name": "BankBattle",
+  "description": "Application interactive pour animer des battles entre équipes de conseillers bancaires.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2C5AA0",
+  "orientation": "landscape",
+  "icons": [
+    {
+      "src": "/faviconbattle.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
